@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bashcame Cemara - Kedai Kopi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- favicon -->
+     <link rel="shortcut icon" href="/assets/imgs/favicon-logo.jpg" type="image/x-icon">
+     <!-- koneksi style  -->
+      <link rel="stylesheet" href="assets/css/style.css">
+      <link rel="stylesheet" href="assets/css/menu.css">
+      <link rel="stylesheet" href="assets/css/telestimoni.css">
+      <link rel="stylesheet" href="assets/css/activiti.css">
+    <style>
+        h2 {
+            color: rgb(227, 136, 0);
+            font-size: 40px;
+            font-style: italic;
+        }
+        h2 span {
+            color: rgb(184, 184, 187);
+            font-style: normal;
+        }
+
+        .logo-text span {
+            color: aqua;
+
+        }
+
+        .testimonial-text {
+            font-size: large;
+            color: blue;
+        }
+
+        .text-hakcipta {
+            color: blue;
+            border-bottom: 5px solid yellow;
+            display: inline-block;
+            margin-bottom: 40px;
+            font-size: 18px;
+            text-align: center;
+        }
+ 
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="logo">
+            <img src="/assets/imgs/favicon-logo.jpg" alt="Bashcame Cemara Logo">
+            <div class="logo-text">kopi <span>Acem</span></div>
+        </div>
+        <nav id="nav">
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#testimonials">Testimoni</a></li>
+                <li><a href="#activities">Aktivitas</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Selamat Datang Diwebsite <span>Kopi-Acem</span></h2>
+            <!-- <h1>KOPI ACEM</h1> -->
+            <p>Pengalaman kopi yang sempurna dalam suasana yang hangat dan nyaman. Nikmati setiap cangkir dengan cita rasa terbaik.</p>
+            <a href="#menu" class="btn">Lihat Menu</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="section-title">
+            <h2>Tentang Kami</h2>
+            <p>Kedai kopi Bashcame Cemara hadir untuk menyajikan kopi pilihan dengan sentuhan alami</p>
+        </div>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="https://profile.fore.coffee/wp-content/uploads/2019/10/biji-kopi-4-e1571136420302.jpg" alt="Tentang Bashcame Cemara">
+            </div>
+            <div class="about-text">
+                <h3>Sejarah Kami</h3>
+                <p>Bashcame Cemara didirikan pada tahun 2020 dengan visi untuk menciptakan tempat yang ideal bagi para pecinta kopi. Kami percaya bahwa kopi bukan hanya minuman, tapi juga bagian dari budaya dan gaya hidup.</p>
+                <p>Dengan bahan baku terbaik dari berbagai daerah di Indonesia, kami menghadirkan cita rasa kopi yang autentik dengan sentuhan modern. Setiap cangkir kopi di Bashcame Cemara adalah perpaduan antara tradisi dan inovasi.</p>
+                <p>Kami juga berkomitmen untuk menjaga keberlanjutan lingkungan dengan menggunakan bahan daur ulang dan mendukung petani kopi lokal.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <div class="section-title">
+            <h2>Menu Kami</h2>
+            <p>Pilihan kopi dan camilan terbaik untuk mengisi hari Anda</p>
+        </div>
+
+          <!-- <div class="container">
+        <header>
+            <h1>Menu Kami</h1>
+            <p class="subtitle">Kopi dan Minuman Pilihan Terbaik</p>
+        </header> -->
+        
+        <div class="menu-tabs">
+            <button class="tab active" data-tab="semua">Semua</button>
+            <button class="tab" data-tab="kopi-free-papua">Kopi Free Papua</button>
+            <button class="tab" data-tab="kopi-mu">Kopi Mu</button>
+            <button class="tab" data-tab="teh">Teh</button>
+            <button class="tab" data-tab="snack">Snack</button>
+        </div>
+        
+        <div id="semua" class="menu-content active">
+            <div class="featured-item">
+                <img src="./assets/imgs/kopi acem.png" alt="Teh Premium" class="featured-image">
+                <div class="featured-info">
+                    <h2 class="featured-title">Kopi Acem Premium</h2>
+                    <p class="featured-description">kopi alami untuk relaksasi Anda</p>
+                    <button class="order-btn" data-item="Teh Premium" data-price="25000">Tambah Pesan Sekarang</button>
+                </div>
+            </div>
+            
+            <div class="menu-items">
+                <!-- Kopi Free Papua -->
+                <div class="menu-item">
+                    <img src="https://asset.kompas.com/crops/FtHUHmvhseDe4BYdfy5PoBaEVWo=/7x6:993x663/750x500/data/photo/2017/04/18/2438001086.jpg" alt="Kopi Hitam" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Kopi Hitam</h3>
+                        <p class="menu-item-price">Rp 15.000</p>
+                        <p class="menu-item-description">Kopi hitam pekat dari Papua</p>
+                        <div class="size-options">
+                            <div class="size-option" data-size="kecil" data-price="15000">Kecil</div>
+                            <div class="size-option selected" data-size="sedang" data-price="18000">Sedang</div>
+                            <div class="size-option" data-size="besar" data-price="22000">Besar</div>
+                        </div>
+                        <button class="menu-item-btn" data-item="Kopi Hitam">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="https://ds393qgzrxwzn.cloudfront.net/resize/m600x500/cat1/img/images/0/FKloBLGSca.jpg" alt="Kopi Susu Gelas Kecil" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Kopi + Susu</h3>
+                        <p class="menu-item-price">Rp 18.000</p>
+                        <p class="menu-item-description">Kopi susu dengan pilihan ukuran</p>
+                        <div class="size-options">
+                            <div class="size-option selected" data-size="kecil" data-price="18000">Kecil</div>
+                            <div class="size-option" data-size="sedang" data-price="20000">Sedang</div>
+                            <div class="size-option" data-size="besar" data-price="22000">Besar</div>
+                        </div>
+                        <button class="menu-item-btn" data-item="Kopi + Susu">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Kopi Mu -->
+                <div class="menu-item">
+                    <img src="data:image/jpeg;base64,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" alt="Kopi Hitam Gelas Kecil" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Kopi Hitam Fre Papua</h3>
+                        <p class="menu-item-price">Rp 12.000</p>
+                        <p class="menu-item-description">Kopi hitam dengan pilihan ukuran</p>
+                        <div class="size-options">
+                            <div class="size-option selected" data-size="kecil" data-price="12000">Kecil</div>
+                            <div class="size-option" data-size="sedang" data-price="15000">Sedang</div>
+                            <div class="size-option" data-size="besar" data-price="18000">Besar</div>
+                        </div>
+                        <button class="menu-item-btn" data-item="Kopi Hitam (Kopi Mu)">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="https://ceklist.id/wp-content/uploads/2023/08/Kopi-Susu-Enak.jpg" alt="Kopi Susu Gelas Kecil" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Kopi + Susu Free Papua</h3>
+                        <p class="menu-item-price">Rp 15.000</p>
+                        <p class="menu-item-description">Kopi susu dengan pilihan ukuran</p>
+                        <div class="size-options">
+                            <div class="size-option selected" data-size="kecil" data-price="15000">Kecil</div>
+                            <div class="size-option" data-size="sedang" data-price="18000">Sedang</div>
+                            <div class="size-option" data-size="besar" data-price="20000">Besar</div>
+                        </div>
+                        <button class="menu-item-btn" data-item="Kopi + Susu (Kopi Mu)">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Teh -->
+                <!-- <div class="menu-item">
+                    <img src="https://picsum.photos/seed/chocolate-vhouton/300/180.jpg" alt="Chocolate Vhouton" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Chocolate Vhouton</h3>
+                        <p class="menu-item-price">Rp 20.000</p>
+                        <p class="menu-item-description">Cokelat premium dengan rasa khas</p>
+                        <button class="menu-item-btn" data-item="Chocolate Vhouton" data-price="20000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div> -->
+                
+                <!-- <div class="menu-item">
+                    <img src="https://picsum.photos/seed/ovaltin/300/180.jpg" alt="Ovaltin" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Ovaltin</h3>
+                        <p class="menu-item-price">Rp 18.000</p>
+                        <p class="menu-item-description">Minuman cokelat malt yang nikmat</p>
+                        <button class="menu-item-btn" data-item="Ovaltin" data-price="18000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div> -->
+                
+                <div class="menu-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-qDuXP1roUPN-MLCR36efBvAozC9hvqS5jCNVLCNAyDT5XTYyO73toUaDZly7eFEbGAU&usqp=CAU" alt="Milo + Susu" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Milo + Susu</h3>
+                        <p class="menu-item-price">Rp 18.000</p>
+                        <p class="menu-item-description">Milo dicampur dengan susu segar</p>
+                        <button class="menu-item-btn" data-item="Milo + Susu" data-price="18000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="data:image/jpeg;base64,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" alt="Es Kopi Acem" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Es Kopi Acem</h3>
+                        <p class="menu-item-price">Rp 15.000</p>
+                        <p class="menu-item-description">Kopi es dengan rasa khas Aceh</p>
+                        <button class="menu-item-btn" data-item="Es Kopi Acem" data-price="15000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- <div class="menu-item">
+                    <img src="https://picsum.photos/seed/es-chocolate/300/180.jpg" alt="Es Chocolate" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Es Chocolate</h3>
+                        <p class="menu-item-price">Rp 18.000</p>
+                        <p class="menu-item-description">Cokelat dingin yang menyegarkan</p>
+                        <button class="menu-item-btn" data-item="Es Chocolate" data-price="18000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div> -->
+                
+                <div class="menu-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSptRwljqEdluZkWO976wv0sNdI_yMUiC3O8g&s" alt="Es Teh" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Es Teh</h3>
+                        <p class="menu-item-price">Rp 10.000</p>
+                        <p class="menu-item-description">Teh dingin yang menyegarkan</p>
+                        <button class="menu-item-btn" data-item="Es Teh" data-price="10000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Snack -->
+                <div class="menu-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6GzSN3DpMalenY4wN2LxfRx_Ypnl_TnR7dg&s" alt="Pisang Goreng" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Pisang Goreng</h3>
+                        <p class="menu-item-price">Rp 12.000</p>
+                        <p class="menu-item-description">Pisang goreng renyah dan manis</p>
+                        <button class="menu-item-btn" data-item="Pisang Goreng" data-price="12000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTOff2gl7Rn0QQDJ3xRnFpY3rDu6mTepQ1Qg&s" alt="Singkong Goreng" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Singkong Goreng</h3>
+                        <p class="menu-item-price">Rp 10.000</p>
+                        <p class="menu-item-description">Singkong goreng gurih dan renyah</p>
+                        <button class="menu-item-btn" data-item="Singkong Goreng" data-price="10000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="https://img-global.cpcdn.com/recipes/a1a23f870fe77fe6/1200x630cq80/photo.jpg" alt="Petatas Goreng" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Petatas Goreng</h3>
+                        <p class="menu-item-price">Rp 12.000</p>
+                        <p class="menu-item-description">Petatas goreng dengan bumbu spesial</p>
+                        <button class="menu-item-btn" data-item="Petatas Goreng" data-price="12000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj0nQMBywTxwOD8-V5CAxaPPZQ_h4-lMl7_Q&s" alt="Keladi Goreng" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Keladi Goreng</h3>
+                        <p class="menu-item-price">Rp 12.000</p>
+                        <p class="menu-item-description">Keladi goreng renyah dan gurih</p>
+                        <button class="menu-item-btn" data-item="Keladi Goreng" data-price="12000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- kopi Free Papua  -->
+        <div id="kopi-free-papua" class="menu-content">
+            <div class="featured-item">
+                <img src="./assets/imgs/kopi free papua.png" alt="Kopi Free Papua" class="featured-image">
+                <div class="featured-info">
+                    <h2 class="featured-title">Kopi Free Papua</h2>
+                    <p class="featured-description">Kopi khas Papua dengan cita rasa unik</p>
+                    <button class="order-btn" data-item="Kopi Free Papua" data-price="25000">Tambah Pesan Sekarang</button>
+                </div>
+            </div>
+            
+            <div class="menu-items">
+                <div class="menu-item">
+                    <img src="https://cdn.rri.co.id/berita/Batam/o/1715734289922-images/yjfcqn6cyg25cju.jpeg" alt="Kopi Hitam" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Kopi Hitam Free</h3>
+                        <p class="menu-item-price">Rp 20.000</p>
+                        <p class="menu-item-description">Kopi hitam pekat dari Papua</p>
+                        <div class="size-options">
+                            <div class="size-option" data-size="kecil" data-price="20000">G-Kecil</div>
+                            <div class="size-option selected" data-size="sedang" data-price="25000">G.Sedang</div>
+                            <!-- <div class="size-option" data-size="besar" data-price="22000">G-Besar</div> -->
+                        </div>
+                        <button class="menu-item-btn" data-item="Kopi Hitam">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="https://jogjavoice.com/wp-content/uploads/2025/04/kopi-susu-ultra-milk-800x500.jpeg" alt="Kopi Susu Gelas Kecil" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Kopi + Susu</h3>
+                        <p class="menu-item-price">Rp 25.000</p>
+                        <p class="menu-item-description">Kopi susu dengan pilihan ukuran</p>
+                        <div class="size-options">
+                            <div class="size-option selected" data-size="kecil" data-price="25000">G-Kecil</div>
+                            <!-- <div class="size-option" data-size="sedang" data-price="20000">Sedang</div> -->
+                            <div class="size-option" data-size="besar" data-price="30000">G-Besar</div>
+                        </div>
+                        <button class="menu-item-btn" data-item="Kopi + Susu">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- kopi Mu  -->
+        <div id="kopi-mu" class="menu-content">
+            <div class="featured-item">
+                <img src="https://cdn.grid.id//crop/0x0:0x0/700x465/photo/nationalgeographic/201606161542243_b.jpg" alt="Kopi Mu" class="featured-image">
+                <div class="featured-info">
+                    <h2 class="featured-title">Kopi Mu</h2>
+                    <p class="featured-description">Pilihan kopi sesuai selera Anda</p>
+                    <button class="order-btn" data-item="Kopi Mu" data-price="20000">Tambah Pesan Sekarang</button>
+                </div>
+            </div>
+            
+            <div class="menu-items">
+                <div class="menu-item">
+                    <img src="https://asset.kompas.com/crops/wj2YU_Pn1dyvSi1uH1-azaRv9Yw=/7x6:993x663/1200x800/data/photo/2017/04/18/2438001086.jpg" alt="Kopi Hitam Gelas Kecil" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Kopi Hitam</h3>
+                        <p class="menu-item-price">Rp 5.000</p>
+                        <p class="menu-item-description">Kopi hitam dengan pilihan ukuran</p>
+                        <div class="size-options">
+                            <div class="size-option selected" data-size="kecil" data-price="5000">Kecil</div>
+                            <div class="size-option" data-size="sedang" data-price="10000">Sedang</div>
+                            <!-- <div class="size-option" data-size="besar" data-price="18000">Besar</div> -->
+                        </div>
+                        <button class="menu-item-btn" data-item="Kopi Hitam (Kopi Mu)">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="https://celebrithink.com/wp-content/uploads/2024/03/8-1.jpg" alt="Kopi Susu Gelas Kecil" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Kopi + Susu</h3>
+                        <p class="menu-item-price">Rp 10.000</p>
+                        <p class="menu-item-description">Kopi susu dengan pilihan ukuran</p>
+                        <div class="size-options">
+                            <div class="size-option selected" data-size="kecil" data-price="10000">Kecil</div>
+                            <div class="size-option" data-size="sedang" data-price="15000">Sedang</div>
+                            <!-- <div class="size-option" data-size="besar" data-price="20000">Besar</div> -->
+                        </div>
+                        <button class="menu-item-btn" data-item="Kopi + Susu (Kopi Mu)">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Teh premium  -->
+        <div id="teh" class="menu-content">
+            <div class="featured-item">
+                <img src="https://cdn.antaranews.com/cache/1200x800/2017/10/20171007teh-untuk-buka-puasa.jpg" alt="Teh Premium" class="featured-image">
+                <div class="featured-info">
+                    <h2 class="featured-title">Teh Premium</h2>
+                    <p class="featured-description">Teh alami untuk relaksasi Anda</p>
+                    <button class="order-btn" data-item="Teh Premium" data-price="25000">Tambah Pesan Sekarang</button>
+                </div>
+            </div>
+            
+            <div class="menu-items">
+                <div class="menu-item">
+                    <img src="https://serikatnews.com/wp-content/uploads/2023/01/fresh-green-tea-leaves-sunlight-wallpaper-preview.jpg" alt="Chocolate Vhouton" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Chocolate Vhouton</h3>
+                        <p class="menu-item-price">Rp 20.000</p>
+                        <p class="menu-item-description">Cokelat Vhouton, Ovaltin, Millo + Susu</p>
+                        <button class="menu-item-btn" data-item="Chocolate Vhouton" data-price="20000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- <div class="menu-item">
+                    <img src="https://picsum.photos/seed/ovaltin/300/180.jpg" alt="Ovaltin" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Ovaltin</h3>
+                        <p class="menu-item-price">Rp 18.000</p>
+                        <p class="menu-item-description">Minuman cokelat malt yang nikmat</p>
+                        <button class="menu-item-btn" data-item="Ovaltin" data-price="18000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div> -->
+                
+                <div class="menu-item">
+                    <img src="https://asset.kompas.com/crops/VlLcr2P4E15i1idoJCN4mFWdpB4=/113x47:913x580/1200x800/data/photo/2024/05/02/663290feb5358.jpg" alt="Milo + Susu" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Es Kopi Acem</h3>
+                        <p class="menu-item-price">Rp 30.000</p>
+                        <p class="menu-item-description">Kopi Fremium + Susu</p>
+                        <button class="menu-item-btn" data-item="Milo + Susu" data-price="30000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="https://www.jagel.id/api/listimage/v/Es-Kopi-Hitam-0-2136107e0af29180.jpg" alt="Es Kopi Acem" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Es Kopi Cemara</h3>
+                        <p class="menu-item-price">Rp 20.000</p>
+                        <p class="menu-item-description">Kopi Nescafe + susu</p>
+                        <button class="menu-item-btn" data-item="Es Kopi Acem" data-price="20000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="https://serikatnews.com/wp-content/uploads/2023/01/fresh-green-tea-leaves-sunlight-wallpaper-preview.jpg" alt="Es Chocolate" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Es Chocolate</h3>
+                        <p class="menu-item-price">Rp 20.000</p>
+                        <p class="menu-item-description">Van Houten + Millo</p>
+                        <button class="menu-item-btn" data-item="Es Chocolate" data-price="20000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="https://cdn.rri.co.id/berita/Palangkaraya/o/1731306045976-es_teh48a08e583122/kpvmgtuk4u5g93n.jpeg" alt="Es Teh" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Es Teh</h3>
+                        <p class="menu-item-price">Rp 10.000</p>
+                        <p class="menu-item-description">Teh dingin yang menyegarkan</p>
+                        <button class="menu-item-btn" data-item="Es Teh" data-price="10000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- snack  -->
+        <div id="snack" class="menu-content">
+            <div class="featured-item">
+                <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full//catalog-image/92/MTA-148711241/no_brand_-kiloan-_keripik_singkong_bakar_pedas_manis_-_1000gr_-_kripik_menyok_pohong_balado_zigzag_renyah_1kg_full01_a750c098.jpg" alt="Snack Premium" class="featured-image">
+                <div class="featured-info">
+                    <h2 class="featured-title">Snack Premium</h2>
+                    <p class="featured-description">Cemilan gurih untuk menemani waktu Anda</p>
+                    <button class="order-btn" data-item="Snack Premium" data-price="20000">Tambah Pesan Sekarang</button>
+                </div>
+            </div>
+            
+            <div class="menu-items">
+                <div class="menu-item">
+                    <img src="https://palpos.disway.id/upload/ab4802f17dabd87a9e84c968e14b0205.jpg" alt="Pisang Goreng" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Pisang Goreng</h3>
+                        <p class="menu-item-price">Rp 10.000</p>
+                        <p class="menu-item-description">Pisang goreng renyah dan manis</p>
+                        <button class="menu-item-btn" data-item="Pisang Goreng" data-price="10000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="https://assets.promediateknologi.id/crop/0x0:0x0/750x500/webp/photo/2023/01/31/2587617904.jpg" alt="Singkong Goreng" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Singkong Goreng</h3>
+                        <p class="menu-item-price">Rp 10.000</p>
+                        <p class="menu-item-description">Singkong goreng gurih dan renyah</p>
+                        <button class="menu-item-btn" data-item="Singkong Goreng" data-price="10000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="https://cdn.rri.co.id/berita/Talaud/o/1741820505674-IMG_20250313_070014/oa9swmg7lws16qq.jpeg" alt="Petatas Goreng" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Petatas Goreng</h3>
+                        <p class="menu-item-price">Rp 10.000</p>
+                        <p class="menu-item-description">Petatas goreng dengan bumbu spesial</p>
+                        <button class="menu-item-btn" data-item="Petatas Goreng" data-price="10000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full//catalog-image/109/MTA-148039776/no_brand_-kiloan-_stik_talas_goreng_gurih_-_1kg_-_stick_tales_renyah_murah_full01_70984698.jpg" alt="Keladi Goreng" class="menu-item-image">
+                    <div class="menu-item-info">
+                        <h3 class="menu-item-title">Keladi Goreng</h3>
+                        <p class="menu-item-price">Rp 10.000</p>
+                        <p class="menu-item-description">Keladi goreng renyah dan gurih</p>
+                        <button class="menu-item-btn" data-item="Keladi Goreng" data-price="10000">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="notification" id="notification">
+        <span id="notification-text">Item telah ditambahkan ke keranjang</span>
+    </div>
+    
+    </section>
+    
+
+        <!-- ====== BAGIAN TESTIMONI ====== -->
+<!-- <section class="testimonial-container">
+  <h2>Testimoni Pelanggan</h2>
+  <p>Apa kata mereka tentang pengalaman di Bashcame Cemara</p> -->
+
+   <div class="container">
+        <div class="header">
+            <h1 class="title">Testimoni</h1>
+            <p class="subtitle">Apa kata mereka tentang pengalaman di Bashcame Cemara</p>
+        </div>
+
+
+        
+        <div class="testimonial-slider">
+            <div class="testimonial-card active">
+                <p class="quote">"Kopi di Bashcame Cemara luar biasa! Rasanya sangat autentik dan suasan cafe-nya sangat nyaman untuk bekerja."</p>
+                <div class="avatar-container">
+                    <img src="https://st.depositphotos.com/1537427/3571/v/450/depositphotos_35717211-stock-illustration-vector-user-icon.jpg" alt="Sarah W." class="avatar">
+                </div>
+                <p class="author">Endi Kogoya.</p>
+            </div>
+            
+            <div class="testimonial-card">
+                <p class="quote">"Tempat favorit saya untuk meeting klien. Kopinya selalu konsisten enak dan stafnya sangat ramah."</p>
+                <div class="avatar-container">
+                    <img src="https://st.depositphotos.com/1537427/3571/v/450/depositphotos_35717211-stock-illustration-vector-user-icon.jpg" alt="Budi Santoso" class="avatar">
+                </div>
+                <p class="author">Enjel Wanimbo</p>
+            </div>
+            
+            <div class="testimonial-card">
+                <p class="quote">"Saya datang setiap akhir pekan untuk menikmati cemaran dan kopi spesial mereka. Benar-benar pengalaman yang menyenangkan!"</p>
+                <div class="avatar-container">
+                    <img src="https://st.depositphotos.com/1537427/3571/v/450/depositphotos_35717211-stock-illustration-vector-user-icon.jpg" alt="Maya Putri" class="avatar">
+                </div>
+                <p class="author">Elwen Wenda</p> <br>
+                <p class="testimonial-text"> Anggota</p>
+            </div>
+            
+            <button class="nav-button prev-btn">&#10094;</button>
+            <button class="nav-button next-btn">&#10095;</button>
+        </div>
+        
+        <div class="indicators">
+            <span class="indicator active" data-index="0"></span>
+            <span class="indicator" data-index="1"></span>
+            <span class="indicator" data-index="2"></span>
+        </div>
+    </div>
+
+</div>
+</section>
+
+        <!-- <div class="testimonial-slider">
+            <div class="testimonial-track">
+                <div class="testimonial-slide">
+                    <div class="testimonial-grid">
+                        <div class="testimonial-item">
+                            <div class="testimonial-image">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Pelanggan">
+                            </div>
+                            <p class="testimonial-text">"Kopi di Bashcame Cemara luar biasa! Rasanya sangat autentik dan suasana cafe-nya sangat nyaman untuk bekerja."</p>
+                            <p class="testimonial-name">Sarah W.</p>
+                        </div>
+                        <div class="testimonial-item">
+                            <div class="testimonial-image">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Pelanggan">
+                            </div>
+                            <p class="testimonial-text">"Saya sudah menjadi pelanggan setia selama 2 tahun. Kualitas kopi konsisten dan pelayanannya sangat ramah."</p>
+                            <p class="testimonial-name">Budi S.</p>
+                        </div>
+                        <div class="testimonial-item">
+                            <div class="testimonial-image">
+                                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Pelanggan">
+                            </div>
+                            <p class="testimonial-text">"Tempatnya instagramable dan kopi-nya enak! Sering datang bareng teman-teman untuk ngobrol sambil minum kopi."</p>
+                            <p class="testimonial-name">Rina A.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-grid">
+                        <div class="testimonial-item">
+                            <div class="testimonial-image">
+                                <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Pelanggan">
+                            </div>
+                            <p class="testimonial-text">"Barista-nya sangat ahli dan ramah. Setiap kunjungan pasti mendapatkan rekomendasi kopi yang sesuai dengan selera."</p>
+                            <p class="testimonial-name">Agus M.</p>
+                        </div>
+                        <div class="testimonial-item">
+                            <div class="testimonial-image">
+                                <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Pelanggan">
+                            </div>
+                            <p class="testimonial-text">"Kue-kuen mereka juga sangat enak dan sesuai dengan kopi. Suasananya tenang dan cocok untuk belajar."</p>
+                            <p class="testimonial-name">Dewi L.</p>
+                        </div>
+                        <div class="testimonial-item">
+                            <div class="testimonial-image">
+                                <img src="https://randomuser.me/api/portraits/men/88.jpg" alt="Pelanggan">
+                            </div>
+                            <p class="testimonial-text">"Saya sangat suka dengan event live music yang merekaadakan. Musik akustik dengan kopi enak, kombinasi sempurna!"</p>
+                            <p class="testimonial-name">Rio K.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-grid">
+                        <div class="testimonial-item">
+                            <div class="testimonial-image">
+                                <img src="https://randomuser.me/api/portraits/women/66.jpg" alt="Pelanggan">
+                            </div>
+                            <p class="testimonial-text">"Pelayanan yang sangat cepat dan ramah. Selalu menjadi tempat favorit saya untuk meeting dengan klien."</p>
+                            <p class="testimonial-name">Maya S.</p>
+                        </div>
+                        <div class="testimonial-item">
+                            <div class="testimonial-image">
+                                <img src="https://randomuser.me/api/portraits/men/33.jpg" alt="Pelanggan">
+                            </div>
+                            <p class="testimonial-text">"Workshop kopi yang merekaadakan sangat edukatif. Belajar banyak hal baru tentang proses pembuatan kopi."</p>
+                            <p class="testimonial-name">Hendra W.</p>
+                        </div>
+                        <div class="testimonial-item">
+                            <div class="testimonial-image">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Pelanggan">
+                            </div>
+                            <p class="testimonial-text">"Saya selalu datang ke sini setiap pagi sebelum bekerja. Kopi mereka memberi saya energi untuk memulai hari."</p>
+                            <p class="testimonial-name">Fitri A.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <div class="slider-btn prev-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </div>
+                <div class="slider-btn next-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </div>
+            <div class="slider-dots">
+                <div class="slider-dot active" data-index="0"></div>
+                <div class="slider-dot" data-index="1"></div>
+                <div class="slider-dot" data-index="2"></div>
+            </div>
+        </div> -->
+    <!-- </section> -->
+
+    <!-- Activities -->
+    <section id="activities">
+        <div class="section-title">
+            <h2>Aktivitas Kami</h2>
+            <p>Acara dan kegiatan yang kami adakan di Bashcame Cemara</p>
+        </div>
+        <!-- Navigasi kecil untuk aktivitas -->
+        <!-- <div class="activities-nav">
+            <div class="activity-nav-item active" data-activity="all">Semua</div>
+            <div class="activity-nav-item" data-activity="buku">Buku</div>
+            <div class="activity-nav-item" data-activity="music">Live Music</div>
+            <div class="activity-nav-item" data-activity="game">Game</div>
+        </div>
+        <div class="activities-grid">
+            <div class="activity-item" data-category="buku">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3" alt="Workshop Kopi">
+                <div class="activity-overlay">
+                    <h3>Workshop Kopi</h3>
+                    <p>Pelajari cara membuat kopi artisanal dari para ahli</p>
+                </div>
+            </div>
+            <div class="activity-item" data-category="music">
+                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3" alt="Live Music">
+                <div class="activity-overlay">
+                    <h3>Live Music</h3>
+                    <p>Nikmati musik akustik setiap akhir pekan</p>
+                </div>
+            </div>
+            <div class="activity-item" data-category="game">
+                <img src="https://images.unsplash.com/photo-1496128849766-3a5f8a5e03bb?ixlib=rb-4.0.3" alt="Book Club">
+                <div class="activity-overlay">
+                    <h3>Book Club</h3>
+                    <p>Berbagi cerita dan diskusi buku setiap Kamis malam</p>
+                </div>
+            </div>
+            <div class="activity-item" data-category="game">
+                <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3" alt="Game Night">
+                <div class="activity-overlay">
+                    <h3>Game Night</h3>
+                    <p>Enjoy various board games every Friday night</p>
+                </div>
+            </div>
+            <div class="activity-item" data-category="buku">
+                <img src="https://images.unsplash.com/photo-1444964108212-62671c69e7f7?ixlib=rb-4.0.3" alt="Poetry Reading">
+                <div class="activity-overlay">
+                    <h3>Poetry Reading</h3>
+                    <p>Share and enjoy poetry every second Saturday</p>
+                </div>
+            </div>
+            <div class="activity-item" data-category="music">
+                <img src="https://images.unsplash.com/photo-1573164208140-4a03a0b6c6b6?ixlib=rb-4.0.3" alt="Jazz Night">
+                <div class="activity-overlay">
+                    <h3>Jazz Night</h3>
+                    <p>Live jazz performance every first Saturday</p>
+                </div>
+            </div> -->
+
+              <div class="container">
+        <div class="header">
+            <h1>Aktivitas Kami</h1>
+            <p class="Text-Pragraf">Kesediaan yang tersedia oleh kopi acem </p>
+        </div>
+
+        <div class="filter-container">
+            <div class="filter-tag active" data-filter="semua">Semua</div>
+            <div class="filter-tag" data-filter="buku">Buku</div>
+            <div class="filter-tag" data-filter="musik">Musik</div>
+            <div class="filter-tag" data-filter="game">Game</div>
+        </div>
+
+        <div class="activities-grid">
+            <div class="activity-card category-buku" data-category="buku" data-activity="book-club">
+                <div class="activity-icon">📚</div>
+                <h3 class="activity-title">Book Club</h3>
+                <p class="activity-description">Kami Sediakan buku untuk membaca bisa ambil dan membaca sambil nikmati kopi, buku andalah jendelah dunia dan masah depan</p>
+                <button class="detail-button">Selengkapnya →</button>
+            </div>
+
+            <div class="activity-card category-musik" data-category="musik" data-activity="live-music">
+                <div class="activity-icon">🎵</div>
+                <h3 class="activity-title">Live Music</h3>
+                <p class="activity-description">Nikmati musik akustik menjelang akhir pekan dengan berbagai genre</p>
+                <button class="detail-button">Selengkapnya →</button>
+            </div>
+
+            <div class="activity-card category-game" data-category="game" data-activity="game-night">
+                <div class="activity-icon">🎲</div>
+                <h3 class="activity-title">Game Night</h3>
+                <p class="activity-description">Setiap Jumat malam main board game dengan koleksi lebih dari 50 game</p>
+                <button class="detail-button">Selengkapnya →</button>
+            </div>
+
+            <!-- <div class="activity-card category-buku" data-category="buku" data-activity="poetry-reading">
+                <div class="activity-icon">📝</div>
+                <h3 class="activity-title">Poetry Reading</h3>
+                <p class="activity-description">Setiap Sabtu kedua kami mengadakan sesi berbagi puisi dengan tema khusus</p>
+                <button class="detail-button">Selengkapnya →</button>
+            </div>
+
+            <div class="activity-card category-musik" data-category="musik" data-activity="jazz-night">
+                <div class="activity-icon">🎺</div>
+                <h3 class="activity-title">Jazz Night</h3>
+                <p class="activity-description">Setiap Sabtu pertama kami menghadirkan performansi jazz dengan musisi lokal</p>
+                <button class="detail-button">Selengkapnya →</button>
+            </div>
+
+            <div class="activity-card category-musik" data-category="musik" data-activity="workshop-kopi">
+                <div class="activity-icon">☕</div>
+                <h3 class="activity-title">Workshop Kopi</h3>
+                <p class="activity-description">Belajar membuat art coffee dengan teknik khusus dari barista profesional</p>
+                <button class="detail-button">Selengkapnya →</button>
+            </div>
+        </div> -->
+    </div>
+
+    <!-- Modal Detail -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <button class="close-button" id="closeModal">×</button>
+            <div class="modal-header">
+                <div class="modal-icon" id="modalIcon"></div>
+                <h2 class="modal-title" id="modalTitle"></h2>
+            </div>
+            <div class="modal-body">
+                <p class="modal-description" id="modalDescription"></p>
+                <div class="detail-section">
+                    <h3>📅 Jadwal</h3>
+                    <p id="modalSchedule"></p>
+                </div>
+                <div class="detail-section">
+                    <h3>📍 Lokasi</h3>
+                    <p id="modalLocation"></p>
+                </div>
+                <div class="detail-section">
+                    <h3>💰 Biaya</h3>
+                    <p id="modalPrice"></p>
+                </div>
+                <div class="detail-section">
+                    <h3>✨ Fasilitas</h3>
+                    <ul class="detail-list" id="modalFacilities"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="section-title">
+            <h2>Hubungi Kami</h2>
+            <p>Kunjungi kami atau hubungi untuk informasi lebih lanjut</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Alamat</h3>
+                        <p>Jl. Cemara No. 123, Jakarta Selatan</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Telepon</h3>
+                        <p>+62 812 3456 7890</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Email</h3>
+                        <p>info@bashcamecemara.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Jam Buka</h3>
+                        <p>Senin - Minggu: 7:00 AM - 10:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nama</label>
+                    <input type="text" id="name" placeholder="Masukkan nama Anda">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Masukkan email Anda">
+                </div>
+                <div class="form-group">
+                    <label for="message">Pesan</label>
+                    <textarea id="message" placeholder="Tulis pesan Anda di sini"></textarea>
+                </div>
+                <button type="submit" class="btn">Kirim Pesan</button>
+            </div>
+        </div>
+        <!-- Peta di halaman hubungi kami -->
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d239.3775613611838!2d140.61076082289222!3d-2.592828136306961!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x686cf5002a8fc501%3A0xd716268a1f1da027!2sPondok%20Kopi%20Acem%20HJK!5e1!3m2!1sid!2sid!4v1754562098965!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            <!-- <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.013432895679!2d106.82201531441775!3d-6.225599595301531!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e9d6b7b1af%3A0x5f0c1e0a5d0b1c0!2sCaf%C3%A9%20Batavia%20Kota%20Tua!5e0!3m2!1sid!2sid!4v1624340728136!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe> -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <!-- <p class="text-hakcipta">Ikuti kami di sosial media</p> -->
+            <a href="https://web.facebook.com/share/g/1A9Acpv5z1/"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/kopiacem_hjk/"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p class="copyright">&copy; 2023 Bashcame Cemara. All Rights Reserved.</p>
+         <div class="footer-bottom">
+            <!-- <div class="copyright">
+                © 2023 Aktivitas Kami. Hak Cipta Dilindungi.
+            </div> -->
+            <div class="designer">
+                Desain oleh <a href="https://wakerkwameson.github.io/portofolio.app/">Meson-Wakerkwa</a> | Dikembangkan Tahun-2025
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/java/script.js"></script>
+    <script src="assets/java/menu.js"></script>
+    <script src="assets/java/telestimoni.js"></script>
+    <script src="assets/java/activiti.js"></script>
+ 
+</body>
+</html>
